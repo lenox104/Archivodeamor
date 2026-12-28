@@ -4,10 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portafolio de Lenny Bierd</title>
+  <style>
+    body { margin: 0; background: #111; color: #eee;
+           font-family: Georgia, serif; text-align: center; }
+    header { padding: 40px 20px; }
+    .galeria { display: grid; gap: 16px; padding: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 400px));
+      justify-content: center; }
+    .galeria img { width: 100%; height: 500px; object-fit: cover; }
+  </style>
 </head>
 <body>
-  <h1>Lenny Bierd</h1>
-  <p>Fotografía</p>
-  <img src="Foto1.jpeg" alt="Mi primera foto" style="max-width:100%">
+  <header>
+    <h1>Lenny Bierd</h1>
+    <p>Fotografía</p>
+  </header>
+  <main class="galeria">
+    <img src="Foto1.jpeg" alt="Retrato">
+  </main>
 </body>
 </html>
