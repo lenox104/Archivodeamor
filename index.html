@@ -110,6 +110,7 @@
   </section>
 
   <script src="photos.js"></script>
+  <script src="assignments.js"></script>
   <script>
     const SECTIONS_BY_GROUP = {
       ella: ["Nuestro primer viaje", "Cumpleaños", "Momentos especiales", "Hermosura"],
@@ -118,7 +119,8 @@
     const STORAGE_KEY = "portafolio-asignaciones";
     let assignments = {};
     try {
-      assignments = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      const saved = localStorage.getItem(STORAGE_KEY);
+      assignments = saved ? JSON.parse(saved) : (window.PUBLIC_ASSIGNMENTS || {});
     } catch (error) {
       console.error("No se pudieron cargar las asignaciones guardadas.", error);
       assignments = {};
